@@ -205,7 +205,7 @@ export type StateConfig = {
 	dir?: string;
 };
 
-export type RuntimeKind = "host" | "docker" | "gondolin" | "just-bash" | "vercel" | "cloudflare";
+export type RuntimeKind = "host" | "docker" | "gondolin" | "just-bash" | "vercel" | "cloudflare" | "floo";
 
 export type RuntimeContext = {
 	workspace: string;

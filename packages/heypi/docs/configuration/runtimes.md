@@ -13,6 +13,7 @@ implement the full contract; failed or unsupported operations never fall back to
 | Gondolin | Local QEMU micro-VM | Bind-mounted host roots | `@hunvreus/heypi-runtime-gondolin` |
 | Vercel | Managed remote sandbox | Mirrored host roots | `@hunvreus/heypi-runtime-vercel` |
 | Cloudflare | Caller-owned Sandbox SDK instance | Mirrored host roots | `@hunvreus/heypi-runtime-cloudflare` |
+| Floo | Managed remote sandbox | Mirrored host roots | `@hunvreus/heypi-runtime-floo` |
 
 ## Host and Docker
 
@@ -41,9 +42,11 @@ import { gondolin } from "@hunvreus/heypi-runtime-gondolin";
 runtime: gondolin({ workspace: "./workspace" })
 ```
 
-Gondolin requires Node.js 23.6 or later and QEMU. Vercel and Cloudflare mirror files before turns and
-after commands so generated files remain available to attachments. Cloudflare requires a
-caller-owned `ISandbox`; Vercel follows the Vercel SDK authentication model.
+Gondolin requires Node.js 23.6 or later and QEMU. Vercel, Cloudflare, and Floo mirror files before
+turns and after commands so generated files remain available to attachments. Cloudflare requires a
+caller-owned `ISandbox`; Vercel follows the Vercel SDK authentication model; Floo takes an
+`apiKey` option or `FLOO_API_KEY` (see the
+[Floo package README](../../../heypi-runtime-floo/README.md)).
 
 ## Environment variables
 

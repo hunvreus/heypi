@@ -40,4 +40,4 @@ resources in `cleanup()`. Use `prepare()` to refresh a reused remote sandbox bef
 Runtime `env` is visible to model-driven code and is not secret-safe. Add credentials only when that
 exposure is acceptable or implement a backend credential broker.
 
-The Gondolin, just-bash, Vercel, and Cloudflare runtime packages are concrete provider examples.
+The Gondolin, just-bash, Vercel, Cloudflare, and Floo runtime packages are concrete provider examples.
