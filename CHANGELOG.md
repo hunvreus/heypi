@@ -5,6 +5,11 @@ incompatible with the previous beta architecture, configuration, persistence, an
 
 ## [Unreleased]
 
+### Added
+
+- Floo Sandbox runtime provider (`@hunvreus/heypi-runtime-floo`): managed remote sandbox with
+  mirrored host roots, authenticated with a Floo API key.
+
 ## [0.3.0-beta.2] - 2026-07-21
 
 ### Changed

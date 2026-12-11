@@ -5,6 +5,7 @@
 	"workspaces": [
 		"packages/heypi",
 		"packages/heypi-runtime-cloudflare",
+		"packages/heypi-runtime-floo",
 		"packages/heypi-runtime-gondolin",
 		"packages/heypi-runtime-just-bash",
 		"packages/heypi-runtime-vercel",

@@ -53,6 +53,7 @@ credentials. Replace `local()` with Slack, Discord, Telegram, or webhook for net
 - [`@hunvreus/heypi-runtime-gondolin`](packages/heypi-runtime-gondolin): local QEMU micro-VM.
 - [`@hunvreus/heypi-runtime-vercel`](packages/heypi-runtime-vercel): managed Vercel Sandbox.
 - [`@hunvreus/heypi-runtime-cloudflare`](packages/heypi-runtime-cloudflare): Cloudflare Sandbox SDK adapter.
+- [`@hunvreus/heypi-runtime-floo`](packages/heypi-runtime-floo): managed Floo Sandbox.
 - [`create-heypi`](packages/create-heypi): project scaffolder.
 
 The canonical documentation source is [`packages/heypi/docs`](packages/heypi/docs). The complete
